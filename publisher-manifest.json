@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c1333b44e32963afe42fa37c",
+  "owner": "uxmwvk",
+  "repo": "page-f33ff7a99acbadf141d6337c",
+  "title": "猪猪侠",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f33ff7a99acbadf141d6337c",
+      "a": "猪猪侠",
+      "b": "机场官网线路发布页",
+      "entity": "猪猪侠",
+      "brand": "猪猪侠",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b6ff87a396daa28dd200b253bf9df3e812a3140073aa121ceb54838706611283",
+      "content": {
+        "primary_entity": "猪猪侠",
+        "keyword1": "猪猪侠",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选对应客户端：Windows 用 Clash Verge，macOS 用 ClashX Pro，Android 用 Clash Meta for Android，iOS 用 Shadowrocket，路由器端可用 OpenWrt 搭配 PassWall。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "订阅导入客户端后即可开始使用，按设备数量选套餐更省心。",
+          "AI_CLOSING_TITLE": "选好套餐即可连接",
+          "AI_DESCRIPTION": "，围绕设备数量、流量周期与线路类型组合套餐，基础版到团队版覆盖单人、多设备与小型团队场景。",
+          "AI_FAQ_ANSWER_1": "基础版 ¥15/月，含 100GB 流量与 3 台设备；旗舰版 ¥35/月，含 300GB 流量、5 台设备与 IPLC 专线；团队版 ¥85/月，含 1000GB 流量与 20 台设备。",
+          "AI_FAQ_ANSWER_2": "按设备系统选择：Windows 可用 Clash Verge，macOS 可用 ClashX Pro，Android 可用 Clash Meta for Android，iOS 可用 Shadowrocket。",
+          "AI_FAQ_ANSWER_3": "导入订阅一般需要两步：复制订阅链接，粘贴到客户端订阅栏，更新后选择节点连接。具体操作可查看对应客户端文档。",
+          "AI_FAQ_ANSWER_4": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台。设备数超限时添置新套餐或升级到更高版本更合适。",
+          "AI_FAQ_ANSWER_5": "月付适合短期体验，年付比月付节省约两个月费用。长期使用选年付，短期测试选月付，灵活调整。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "套餐价格和流量分别包含多少？",
+          "AI_FAQ_QUESTION_2": "不同设备该选哪个客户端？",
+          "AI_FAQ_QUESTION_3": "订阅链接导入客户端怎么操作？",
+          "AI_FAQ_QUESTION_4": "同时在线设备数量不够用怎么办？",
+          "AI_FAQ_QUESTION_5": "月付和年付该怎么选？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期三个角度，快速定位适合的配置。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版适合单人 3 台设备内使用，旗舰版满足 5 台多端同步，团队版可达 20 台。",
+          "AI_FEATURE_TEXT_2": "每月流量从 100GB 到 1000GB 分档，轻度浏览选基础版，高频视频与下载选旗舰版以上。",
+          "AI_FEATURE_TEXT_3": "旗舰版解锁全节点流媒体并搭载 IPLC 专线，团队版提供 VIP 高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TITLE_2": "流量周期匹配习惯",
+          "AI_FEATURE_TITLE_3": "线路类型按需升级",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到订阅上线的流程。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "猪猪侠提供多档海外加速套餐，覆盖单人设备到小型团队场景。基础版、旗舰版与团队版在流量、设备数量和线路类型上逐级提升。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备用量",
+          "AI_HIGHLIGHT_1": "基础版 100GB 流量支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 300GB 流量与 IPLC 专线",
+          "AI_HIGHLIGHT_3": "团队版 1000GB 流量支持 20 台设备",
+          "AI_PLANS_INTRO": "基础版适合单人 3 台设备，旗舰版主打 5 台设备与 IPLC 专线，团队版面向 20 台设备与定制路由。月付灵活、年付更省，按设备量与流量需求对比选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按设备数量与每月流量需求，在基础版、旗舰版和团队版之间选出合适档位。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本是否满足套餐要求，查看订阅所需的适配信息。",
+          "AI_STEP_TEXT_3": "复制订阅链接，按对应客户端文档导入并更新节点，即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "按客户端文档配置订阅",
+          "AI_VISUAL_TITLE": "猪猪侠加速套餐"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zhangyum.cn",
+    "host": "zhangyum.cn"
+  },
+  "file_hashes": {
+    "index.html": "dfec0531a95b0ee5e514926268c2bcffc247246f247f797d7a82e0e603438c82",
+    "sitemap.xml": "708e433075c71dde7daa1b176261b37865dcd9718b89cfe3138fa68c0be7299a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0c7385bb68ec6530ea30e735764a685da707f50593e7e1281a99f6acb1689e2e",
+    "robots.txt": "4c6f46c7a056db76a74559a1a8a7a080de36994c134dc52f88b3b9f6f48e862e",
+    "d387f3f37b8fd11ec50884517dabc884.txt": "6aae4e8e2ec6663b8e0bc2a6aa52214a1e14013c18dfb50492b1b3e909a77975"
+  },
+  "revision": "e0288d5d1268d0d81a1458db710c886c30ebc02d935ff0405bc828411257c5fa"
+}
